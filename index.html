@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Revisão RPG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="startScreen">
+  <h1>REVISÃO RPG 🧠⚔️</h1>
+  <input id="nicknameInput" placeholder="Digite seu nickname">
+  <button onclick="startGame()">Começar</button>
+</div>
+
+<div id="game" class="hidden">
+  <div id="hud">
+    <span id="nick"></span>
+    <span id="points"></span>
+    <span id="potions"></span>
+  </div>
+
+  <div id="arena">
+    <div id="player"></div>
+    <div id="monster"></div>
+  </div>
+
+  <div id="questionBox">
+    <p id="question"></p>
+    <div id="answers"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

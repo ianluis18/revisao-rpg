@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: monospace;
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+#startScreen {
+  margin-top: 100px;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px;
+}
+
+#hud {
+  display: flex;
+  justify-content: space-around;
+  background: #000;
+  padding: 10px;
+  border-bottom: 3px solid #0f0;
+}
+
+#arena {
+  position: relative;
+  height: 200px;
+  background: repeating-linear-gradient(
+    45deg,
+    #0a0,
+    #0a0 10px,
+    #090 10px,
+    #090 20px
+  );
+}
+
+#player {
+  width: 20px;
+  height: 20px;
+  background: black;
+  position: absolute;
+  bottom: 20px;
+  left: 40px;
+}
+
+#monster {
+  width: 30px;
+  height: 30px;
+  background: crimson;
+  position: absolute;
+  bottom: 20px;
+  right: 40px;
+}
+
+#questionBox {
+  background: #222;
+  padding: 15px;
+  border-top: 3px solid #0f0;
+}
+
+button.answer {
+  display: block;
+  width: 80%;
+  margin: 5px auto;
+}
